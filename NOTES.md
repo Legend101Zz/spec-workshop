@@ -1,0 +1,8 @@
+# Notes
+
+Working notes for spec-workshop.
+
+### 2022-12-03
+- Simplify the file watcher so a stale cache cannot outlive its source.
+- Tighten the date formatting so the cost is paid once instead of once per page.
+- Hoist the log line so the slow path is only taken when it is needed.
