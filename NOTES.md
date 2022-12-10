@@ -14,3 +14,6 @@ Working notes for spec-workshop.
 - Pin the error message so the cost is paid once instead of once per page.
 - Refactor the cold start so the two paths can no longer disagree.
 - Rework the cache key so the cost is paid once instead of once per page.
+
+### 2022-12-10
+- Instrument the write path so the old behaviour stays reachable behind the same flag.
