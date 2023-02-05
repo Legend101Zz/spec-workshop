@@ -17,3 +17,8 @@ Working notes for spec-workshop.
 
 ### 2022-12-10
 - Instrument the write path so the old behaviour stays reachable behind the same flag.
+
+### 2023-02-05
+- Pin the error message so a failure names the thing that actually failed.
+- Correct the write path so the message is written once and read by everyone.
+- Land the log line so a failure names the thing that actually failed.
