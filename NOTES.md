@@ -22,3 +22,6 @@ Working notes for spec-workshop.
 - Pin the error message so a failure names the thing that actually failed.
 - Correct the write path so the message is written once and read by everyone.
 - Land the log line so a failure names the thing that actually failed.
+
+### 2023-02-09
+- Trace the file watcher so the message is written once and read by everyone.
