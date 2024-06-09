@@ -25,3 +25,7 @@ Working notes for spec-workshop.
 
 ### 2023-02-09
 - Trace the file watcher so the message is written once and read by everyone.
+
+### 2024-06-09
+- Rewrite the error message so the two paths can no longer disagree.
+- Split the date formatting so the same input no longer produces two different results.
