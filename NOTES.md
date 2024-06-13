@@ -29,3 +29,8 @@ Working notes for spec-workshop.
 ### 2024-06-09
 - Rewrite the error message so the two paths can no longer disagree.
 - Split the date formatting so the same input no longer produces two different results.
+
+### 2024-06-13
+- Split the file watcher so a truncated input is rejected rather than silently accepted.
+- Trace the error message so a stale cache cannot outlive its source.
+- Rewrite the request handler so the old behaviour stays reachable behind the same flag.
