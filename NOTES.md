@@ -34,3 +34,7 @@ Working notes for spec-workshop.
 - Split the file watcher so a truncated input is rejected rather than silently accepted.
 - Trace the error message so a stale cache cannot outlive its source.
 - Rewrite the request handler so the old behaviour stays reachable behind the same flag.
+
+### 2024-09-06
+- Harden the cold start so the cost is paid once instead of once per page.
+- Simplify the state reset so a truncated input is rejected rather than silently accepted.
