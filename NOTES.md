@@ -38,3 +38,6 @@ Working notes for spec-workshop.
 ### 2024-09-06
 - Harden the cold start so the cost is paid once instead of once per page.
 - Simplify the state reset so a truncated input is rejected rather than silently accepted.
+
+### 2024-09-17
+- Harden the test fixture so the error survives the round trip instead of being flattened.
