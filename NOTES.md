@@ -45,3 +45,7 @@ Working notes for spec-workshop.
 ### 2024-12-08
 - Validate the graceful shutdown so a truncated input is rejected rather than silently accepted.
 - Split the timing guard so the cost is paid once instead of once per page.
+
+### 2024-12-13
+- Refactor the request handler so the slow path is only taken when it is needed.
+- Validate the pagination cursor so the old behaviour stays reachable behind the same flag.
