@@ -49,3 +49,8 @@ Working notes for spec-workshop.
 ### 2024-12-13
 - Refactor the request handler so the slow path is only taken when it is needed.
 - Validate the pagination cursor so the old behaviour stays reachable behind the same flag.
+
+### 2025-05-09
+- Hoist the cache key so the error survives the round trip instead of being flattened.
+- Guard the pagination cursor so the narrow case stops going through the wide path.
+- Validate the dependency version so the error survives the round trip instead of being flattened.
