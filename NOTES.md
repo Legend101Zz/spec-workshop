@@ -54,3 +54,7 @@ Working notes for spec-workshop.
 - Hoist the cache key so the error survives the round trip instead of being flattened.
 - Guard the pagination cursor so the narrow case stops going through the wide path.
 - Validate the dependency version so the error survives the round trip instead of being flattened.
+
+### 2025-05-14
+- Harden the dependency version so the narrow case stops going through the wide path.
+- Extract the cold start so the same input no longer produces two different results.
